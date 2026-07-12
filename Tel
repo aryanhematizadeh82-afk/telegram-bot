@@ -1,0 +1,24 @@
+telegram-bot/
+│
+├── bot.py
+├── config.py
+├── requirements.txt
+├── Procfile
+├── railway.json
+├── .gitignore
+│
+├── handlers/
+│   ├── start.py
+│   ├── story.py
+│   ├── logo.py
+│   └── language.py
+│
+├── services/
+│   ├── openai_service.py
+│   ├── image_service.py
+│   └── translation.py
+│
+├── database/
+│   └── database.py
+│
+└── assets/
